@@ -27,14 +27,6 @@ I am a Software Developer and Blockchain/Automation Engineer. I design and build
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=KDAspec&show_icons=true&theme=dark&hide_border=true" alt="KDAspec's GitHub Stats" />
-</p>
-
----
-
 ### 📫 Connect with Me
 
 Feel free to reach out to discuss custom Telegram bots, API integrations, or Web3 automation projects:
